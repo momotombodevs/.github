@@ -4,11 +4,11 @@
   </a>
 </p>
 
-<p align="center"><em>Building technology at new heights.</em></p>
+<p align="center"><em>Software consulting &amp; engineering company · Nicaragua</em></p>
 
 # 🌋 Hi, we're Momotombo Devs
 
-We build technology from Nicaragua for the world. We're a software development team that ships **mobile and desktop apps, APIs, AI agents, and open source tools**.
+Momotombo Devs is a software consulting and engineering company based in Nicaragua that builds native mobile apps and complete business systems, designs software architecture, and integrates payments and platforms for companies in Nicaragua and across the Americas.
 
 PHP, Laravel, and NativePHP Mobile are where we started, but they're not the whole story: we also work with TypeScript, React, Electron, Kotlin, Swift, Python, and Java, and pick the stack that fits the problem.
 
@@ -22,6 +22,18 @@ Everything we publish is open for you to use, review, and improve.
 - **Apps**: mobile apps for iOS and Android, and desktop apps for macOS, Windows, and Linux.
 - **AI agents**: agents and automations that plug into real products and workflows.
 - **Open source**: packages and tools we build for our own projects and share with everyone.
+
+---
+
+### 🧭 Our products
+
+- **[Plun](https://getplun.com/)**: restaurant operations.
+- **[Cuenta Clara](https://cuentaclara.momotombo.dev/)**: split group expenses.
+- **[QLNK](https://qlnk.app/)**: short links and QR codes.
+- **[Mi Liga](https://miliga.co/)**: amateur league management.
+- **[Volcancito](https://volcancito.app/)**: reading and counting for ages 3 to 8.
+
+See [all our apps](https://momotombo.dev/apps/) and [our open source work](https://momotombo.dev/open-source/).
 
 ---
 
